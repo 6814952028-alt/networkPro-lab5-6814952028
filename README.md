@@ -8,9 +8,9 @@
 ## 1. การทำงานพร้อมกันด้วย Multithreading
 ไฟล์โค้ด: `Multithreading.py`
 
-![ผลลัพธ์แบบฝึกหัดที่ 1](ex1-multithreading.png)
+![ผลลัพธ์แบบฝึกหัดที่ 1](ex1-multithreading.png.png)
 
 ## 2. การทำงานพร้อมกันด้วย Asynchronous Programming (Asyncio)
 ไฟล์โค้ด: `Asynchronous.py`
 
-![ผลลัพธ์แบบฝึกหัดที่ 2](ex2-asynchronous.png)
+![ผลลัพธ์แบบฝึกหัดที่ 2](ex2-asynchronous.png.png)
